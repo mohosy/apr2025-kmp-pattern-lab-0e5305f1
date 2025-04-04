@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KMP Pattern Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>KMP Pattern Lab</h1>
+    <p>Visualize how Knuth-Morris-Pratt string matching works.</p>
+
+    <label for="text">Text</label>
+    <textarea id="text" rows="5">ABABDABACDABABCABAB</textarea>
+
+    <label for="pattern">Pattern</label>
+    <input id="pattern" type="text" value="ABABCABAB" />
+
+    <div class="buttons">
+      <button id="run">run kmp</button>
+      <button id="sample">load sample</button>
+      <button id="clear">clear</button>
+    </div>
+
+    <section class="card">
+      <h2>LPS Table</h2>
+      <div id="lps"></div>
+    </section>
+
+    <section class="card">
+      <h2>Matches</h2>
+      <ul id="matches"></ul>
+    </section>
+
+    <section class="card">
+      <h2>Trace</h2>
+      <pre id="trace"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

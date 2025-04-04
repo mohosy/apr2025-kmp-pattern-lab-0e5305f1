@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #dbeafe, #fef3c7);
+  display: grid;
+  place-items: center;
+}
+
+.app {
+  width: min(94vw, 900px);
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+}
+
+h1 {
+  margin: 0;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+textarea,
+input {
+  width: 100%;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 9px;
+  font-family: "Courier New", monospace;
+}
+
+.buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: lowercase;
+  background: #93c5fd;
+}
+
+.card {
+  margin-top: 12px;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+#lps table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#lps td,
+#lps th {
+  border: 1px solid #334155;
+  padding: 6px;
+  text-align: center;
+}
+
+#matches {
+  margin: 0;
+  padding-left: 18px;
+}
+
+#trace {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  min-height: 160px;
+}
