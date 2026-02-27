@@ -11,3 +11,5 @@ Visual tool for understanding the KMP string search algorithm.
 ## Run
 
 Open `index.html` in a browser.
+
+Review burst seed PR (2026-02-27).
